@@ -107,6 +107,15 @@ h3 small{font-size:.6em;letter-spacing:.1em;font-weight:700;margin-left:.6em}
 .ramen.three figure{height:clamp(150px,16vw,200px);display:flex;align-items:center;justify-content:center}
 .ramen.three figure img{height:100%;width:auto;max-width:100%;object-fit:contain;margin:0 auto}
 .ramen.three .list{font-size:.98rem}
+.ramen.four{grid-template-columns:repeat(2,1fr);gap:clamp(28px,4.5vw,56px)}
+.ramen.four figure{height:clamp(160px,17vw,215px);display:flex;align-items:center;justify-content:center}
+.ramen.four figure img{height:100%;width:auto;max-width:100%;object-fit:contain;margin:0 auto}
+.ramen.four .list{font-size:1rem}
+.ramen-note{height:calc(clamp(160px,17vw,215px) - 31px);margin-bottom:6px;display:flex;align-items:center;justify-content:center;
+  background:#FBFAF3;border:1px solid var(--rule);border-radius:10px;padding:18px clamp(16px,2.2vw,26px)}
+.ramen-note p{font-size:.92rem;font-weight:500;line-height:1.95;color:var(--ink-soft);letter-spacing:.02em}
+.ramen-note b{font-weight:800;color:var(--ink)}
+.ramen h3 .kicker{display:block;font-size:.62em;font-weight:700;letter-spacing:.1em;color:var(--red);margin-bottom:1px}
 .ramen figure{margin-bottom:6px}
 .ramen figure img{width:78%;margin-left:auto}
 .ramen .list{font-size:1.05rem}
@@ -232,10 +241,11 @@ footer .info{font-weight:500;letter-spacing:.04em;font-size:.9rem;margin-top:14p
 footer small{display:block;margin-top:16px;font-size:.75rem;opacity:.75;letter-spacing:.08em}
 
 @media (max-width:760px){
-  .ramen,.ramen.three,.grid2,.cafe-grid,.access{grid-template-columns:1fr}
+  .ramen,.ramen.three,.ramen.four,.grid2,.cafe-grid,.access{grid-template-columns:1fr}
   .ramen figure img{width:72%;margin:0 auto}
-  .ramen.three figure{height:auto}
-  .ramen.three figure img{height:auto;width:72%;margin:0 auto}
+  .ramen.three figure,.ramen.four figure{height:auto}
+  .ramen.three figure img,.ramen.four figure img{height:auto;width:72%;margin:0 auto}
+  .ramen-note{height:auto;padding:20px 22px}
   nav{width:100%}
   nav ul{justify-content:center;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:6px 0}
   .head{justify-content:center}
